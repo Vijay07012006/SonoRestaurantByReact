@@ -1,0 +1,249 @@
+body {
+    background-color: #851108 !important;
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+}
+
+/* * {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+} */
+ p , h1, h2, h3, h4, h5, h6  ,a , span , label{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.slidingFood {
+    position: relative;
+    z-index: 0;
+}
+
+.custom-navbar {
+    position: fixed;
+    top: 0px;      
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    background: transparent;
+    margin: 5px 0;
+}
+
+
+.custom-navbar .nav-link {
+    margin: 0 10px;
+    font-size: 22px;
+    color: white ;
+    transition: color 0.3s ease;
+}
+
+
+.custom-navbar .nav-link:hover {
+    color: #ffcc00 !important;
+    transform: translateY(-2px);
+}
+
+.logo-img {
+    height: 90px;
+    width: 90px;
+    margin: 0px 0px;
+}
+.carousel img {
+    height: 100vh;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: end;
+}
+
+.icon {
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.icon:hover {
+    transform: scale(1.2);
+}
+.facebook {
+    color: #1877F2;
+}
+
+.instagram {
+    color: #eeeded;
+}
+
+/* Parent position */
+.dropdown-hover {
+    position: relative;
+}
+
+/* Dropdown box */
+.dropdown-menu-custom {
+    position: absolute;
+    left: 50%;
+    color: white !important;
+    text-align: center;
+    transform: translateX(-50%) translateY(10px);
+    background: transparent;
+    padding: 12px 0;
+    min-width: 180px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.35s ease;
+    z-index: 999;
+}
+
+/* Hover open */
+.dropdown-hover:hover .dropdown-menu-custom {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Dropdown links */
+.dropdown-menu-custom li {
+    list-style: none;
+}
+
+.dropdown-menu-custom li a {
+    display: block;
+    padding: 3px 20px;
+    color: #f9f5f5;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background 0.3s ease;
+}
+.dropdown-menu-custom li a:hover{
+    color: goldenrod !important;
+}
+.menu-list{
+    list-style-type:none;
+    font-size:18px;
+}
+.menu-link{
+    transition: color 0.2s ease;
+    color: white !important;
+}
+.menu-link:hover{
+    color: goldenrod !important;
+}
+#aboutUsSection {
+    background-color: #160908 !important;
+    transition: background-color 0.3s ease;
+    padding: 40px 20px;
+}   
+ #aboutUsSection p {
+    color: white;
+    font-size: 18px;
+}
+#awardSection {
+    /* background-color: #160908 !important; */
+    background-image: url('../src/assets/Images/patern-dark-bg.jpg');
+    transition: background-color 0.3s ease;
+    padding: 10px 20px;
+    color: white;
+}   
+ #awardSection p {
+    color: white;
+    font-size: 18px;
+}
+
+.logoSwiper {
+    width: 100%;
+    padding: 40px 0;
+}
+
+.logo-slide {
+    width: auto !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-slide img {
+    height: 120px;
+    width: auto;
+    object-fit: contain;
+}
+.makeAReservation {
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+.makeAReservation:hover {
+    color: goldenrod !important;
+    border-bottom: 2px solid goldenrod !important;
+
+}
+.inf{
+    transition: color 0.3s ease;
+    font-weight:100 !important;
+    font-size: 18px !important;
+}
+.inf:hover {
+    color: goldenrod !important;
+}
+#Infomationsection {
+    background-image: url('../src/assets/Images/patern-dark-bg.jpg');
+    padding: 40px 20px;
+}   
+
+#products {
+    /* background-color: #160908 !important; */
+    transition: background-color 0.3s ease;
+    /* padding: 40px 20px; */
+    font-size: 20px;
+
+}   
+ #products:hover {
+    color: goldenrod !important;
+    .instagram {
+        color: goldenrod !important;
+        transform: translate(0px , 5px);
+    }
+}
+#eventsAndNews {
+    background-image: url('../src/assets/Images/patern-dark-bg.jpg');
+
+}   
+.reservationImg{
+    background-image: url('../src/assets/Images/Sono-Reservations.jpg');
+    height: 800px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.EventsImg {
+     background-image: url('../src/assets/Images/Sono-Events.jpg');
+    height: 800px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.sonoSakuruImg{
+     background-image: url('../src/assets/Images/sono-sakuru-banner.png');
+    height: 800px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.giftCardsImg{
+    background-image: url('../src/assets/Images/sono-sakuru-banner.png');
+    height: 800px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+ 
