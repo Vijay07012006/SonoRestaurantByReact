@@ -1,17 +1,12 @@
 body {
     background-color: #851108 !important;
     margin: 0;
-    padding: 0;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    /* padding-top: 120px;  */
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif !important;
     font-size: 18px;
+    overflow-x:hidden ;
 }
 
-/* * {
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-} */
- p , h1, h2, h3, h4, h5, h6  ,a , span , label{
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-}
 
 .slidingFood {
     position: relative;
@@ -20,22 +15,19 @@ body {
 
 .custom-navbar {
     position: fixed;
-    top: 0px;      
+    top: 0px;
     left: 0;
     width: 100%;
-    z-index: 9999;
+    z-index: 9;
     background: transparent;
     margin: 5px 0;
 }
-
-
 .custom-navbar .nav-link {
     margin: 0 10px;
     font-size: 22px;
-    color: white ;
+    color: white;
     transition: color 0.3s ease;
 }
-
 
 .custom-navbar .nav-link:hover {
     color: #ffcc00 !important;
@@ -47,10 +39,12 @@ body {
     width: 90px;
     margin: 0px 0px;
 }
+
 .carousel img {
-    height: 100vh;
+    height: 100svh;
     object-fit: cover;
 }
+
 
 .carousel-caption {
     background: rgba(0, 0, 0, 0.5);
@@ -74,6 +68,7 @@ body {
 .icon:hover {
     transform: scale(1.2);
 }
+
 .facebook {
     color: #1877F2;
 }
@@ -100,7 +95,7 @@ body {
     opacity: 0;
     visibility: hidden;
     transition: all 0.35s ease;
-    z-index: 999;
+    z-index: 1000;
 }
 
 /* Hover open */
@@ -123,37 +118,48 @@ body {
     font-size: 18px;
     transition: background 0.3s ease;
 }
-.dropdown-menu-custom li a:hover{
+
+.dropdown-menu-custom li a:hover {
     color: goldenrod !important;
 }
-.menu-list{
-    list-style-type:none;
-    font-size:18px;
+
+.menu-list {
+    list-style: none;
 }
-.menu-link{
+
+.menu-item {
+    font-size: 18px;
+}
+
+.menu-link {
     transition: color 0.2s ease;
     color: white !important;
 }
-.menu-link:hover{
+
+.menu-link:hover {
     color: goldenrod !important;
 }
+
 #aboutUsSection {
     background-color: #160908 !important;
     transition: background-color 0.3s ease;
     padding: 40px 20px;
-}   
- #aboutUsSection p {
+}
+
+#aboutUsSection p {
     color: white;
     font-size: 18px;
 }
+
 #awardSection {
     /* background-color: #160908 !important; */
     background-image: url('../src/assets/Images/patern-dark-bg.jpg');
     transition: background-color 0.3s ease;
     padding: 10px 20px;
     color: white;
-}   
- #awardSection p {
+}
+
+#awardSection p {
     color: white;
     font-size: 18px;
 }
@@ -175,26 +181,31 @@ body {
     width: auto;
     object-fit: contain;
 }
+
 .makeAReservation {
     transition: color 0.3s ease, border-bottom 0.3s ease;
 }
+
 .makeAReservation:hover {
     color: goldenrod !important;
     border-bottom: 2px solid goldenrod !important;
 
 }
-.inf{
+
+.inf {
     transition: color 0.3s ease;
-    font-weight:100 !important;
+    font-weight: 100 !important;
     font-size: 18px !important;
 }
+
 .inf:hover {
     color: goldenrod !important;
 }
+
 #Infomationsection {
     background-image: url('../src/assets/Images/patern-dark-bg.jpg');
     padding: 40px 20px;
-}   
+}
 
 #products {
     /* background-color: #160908 !important; */
@@ -202,48 +213,123 @@ body {
     /* padding: 40px 20px; */
     font-size: 20px;
 
-}   
- #products:hover {
-    color: goldenrod !important;
-    .instagram {
-        color: goldenrod !important;
-        transform: translate(0px , 5px);
-    }
 }
+
+#products:hover {
+    color: goldenrod !important;
+}
+
+#products:hover .instagram {
+    color: goldenrod !important;
+    transform: translate(0px, 5px);
+}
+
 #eventsAndNews {
     background-image: url('../src/assets/Images/patern-dark-bg.jpg');
 
-}   
-.reservationImg{
+}
+
+.reservationImg {
     background-image: url('../src/assets/Images/Sono-Reservations.jpg');
-    height: 800px;
+    min-height: 800px;
+    height: auto;
     width: 100%;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
+
 .EventsImg {
-     background-image: url('../src/assets/Images/Sono-Events.jpg');
-    height: 800px;
+    background-image: url('../src/assets/Images/Sono-Events.jpg');
+    min-height: 800px;
+    height: auto;
     width: 100%;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
-.sonoSakuruImg{
-     background-image: url('../src/assets/Images/sono-sakuru-banner.png');
-    height: 800px;
-    width: 100%;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-.giftCardsImg{
+
+.sonoSakuruImg {
     background-image: url('../src/assets/Images/sono-sakuru-banner.png');
-    height: 800px;
+    min-height: 800px;
+    height: auto;
     width: 100%;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
- 
+
+.giftCardsImg {
+    background-image: url('../src/assets/Images/Gift-Cards.jpg');
+    min-height: 800px;
+    height: auto;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.ContacsImg{
+    background-image: url('../src/assets/Images/Contact-Sono.jpg');
+    min-height: 800px;
+    height: auto;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.ALaCarteImg{
+    background-image: url('../src/assets/Images/Sono-A-la-Carte.jpg');
+    min-height: 700px;
+    height: auto;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.leafLeft {
+    position: absolute;
+    top: 3%;
+    left: -10px;
+    height: 500px;
+    z-index: 999;
+    /* width: 500px; */
+    animation: floatLeftLeaf 6s ease-in-out infinite;
+}
+
+@keyframes floatLeftLeaf {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateX(-200px) translateY(50px);
+    }
+}
+
+.leafRight {
+    position: absolute;
+    top: 70%;
+    right: 0px;
+    height: 500px;
+    /* width: 500px; */
+    z-index: 99;
+    animation: floatRightLeaf 6s ease-in-out infinite;
+    overflow: hidden;
+}
+@keyframes floatRightLeaf {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateX(200px) translateY(50px);
+    }
+}
+.submit:hover{
+    color: white !important;
+    font-size: 22px !important;
+}

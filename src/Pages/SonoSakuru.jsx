@@ -10,7 +10,6 @@ const SonoSakuru = () => {
         <>
             <div className="row p-0 m-0" >
                 <div className="col-sm-12  text-white" >
-                    <Navbar />
                     <div className=' row sonoSakuruImg p-0 m-0 ' >
                         <div className="col-md-4 text-start col-sm-6 pt-4" >
                             <h1 className='mt-5 pt-5 ms-5 display-4' style={{ fontWeight: "300" }}>Sono Sakuru</h1>

@@ -9,7 +9,8 @@ import ViewMenus from '../Components/ViewMenus'
 const Home = () => {
   return (
     <>
-      <Slider />
+     <Slider />
+    
       <ViewMenus/>
       <AwardSection/>
       <FoodCard/>

@@ -5,7 +5,7 @@ import img3 from '../assets/Images/home-slide-3.jpg';
 const Slider = () => {
   return (
     <div className="slidingFood">
-      <div id="carouselExampleIndicators" className="carousel slide " data-bs-ride="carousel">
+      <div id="carouselExampleIndicators" className="carousel slide carousel-fade" data-bs-ride="carousel">
         <div className="carousel-indicators">
           <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" className="active" aria-current="true" aria-label="Slide 1"></button>
           <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
@@ -13,14 +13,14 @@ const Slider = () => {
         </div>
         <div className="carousel-inner">
           <div className="carousel-item active">
-            <img src={img1} className="d-block w-100" alt="First Slide" />
+            <img src={img1} className="d-block w-100" alt="First Slide" style={{height:"700px"}}/>
             <div className="carousel-caption bg-transparent d-none d-md-block">
               <h2>Award Winning</h2>
               <p style={{fontSize:"20px"}}>Brisbane's Best Authentic Japanese Restaurant</p>
             </div>
           </div>
           <div className="carousel-item">
-            <img src={img2} className="d-block w-100" alt="Second Slide" />
+            <img src={img2} className="d-block w-100" alt="Second Slide" style={{height:"700px"}} />
             <div className="carousel-caption bg-transparent d-none d-md-block">
               <h2>Irasshaimasse
                 <span>(Welcome)</span>
@@ -29,7 +29,7 @@ const Slider = () => {
             </div>
           </div>
           <div className="carousel-item">
-            <img src={img3} className="d-block w-100" alt="Third Slide" />
+            <img src={img3} className="d-block w-100" alt="Third Slide" style={{height:"700px"}} />
             <div className="carousel-caption bg-transparent d-none d-md-block">
               <h1>Tradition, Untouched</h1>
             </div>
